@@ -1,0 +1,20 @@
+{
+    "name": "trade-api",
+    "version": "1.0.0",
+    "description": "REST API with load balancing and trade offers",
+    "main": "src/app.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node src/app.js",
+        "dev": "nodemon src/app.js"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.2",
+        "bcryptjs": "^2.4.3",
+        "cors": "^2.8.5"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.3"
+    }
+}

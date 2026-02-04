@@ -1,0 +1,33 @@
+version: "3.8"
+
+services:
+  api1:
+    build: ./api
+    container_name: api1
+    environment:
+      - INSTANCE_ID=api-1
+    networks:
+      - backend
+
+  api2:
+    build: ./api
+    container_name: api2
+    environment:
+      - INSTANCE_ID=api-2
+    networks:
+      - backend
+
+  nginx:
+    build: ./nginx
+    container_name: nginx-lb
+    ports:
+      - "8080:80"
+    depends_on:
+      - api1
+      - api2
+    networks:
+      - backend
+
+networks:
+  backend:
+    driver: bridge
