@@ -1,0 +1,6 @@
+Run this commands
+
+docker compose down
+docker compose up --build
+
+AI helped with trouble shooting
